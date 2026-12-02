@@ -46,6 +46,7 @@ BUFF抵挡
 沉睡
 闭锁
 放逐
+噩梦
 STUNNED（晕眩）
 SILENCED（沉默）
 SLEEPING（沉睡）
