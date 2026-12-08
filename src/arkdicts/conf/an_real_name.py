@@ -1,10 +1,12 @@
-import re
 import os
+import re
+
+from mw2fcitx.tweaks.moegirl import tweak_opencc_t2s
+
 from arkdicts.custom_tweaks import (
     tweak_find_chinese,
     tweak_remove_chars,
 )
-from mw2fcitx.tweaks.moegirl import tweak_opencc_t2s
 from arkdicts.utils.parse_page import (
     SEMANTIC_BLOCK_TAGS,
     SEMANTIC_INLINE_TAGS,
@@ -12,7 +14,7 @@ from arkdicts.utils.parse_page import (
     parse_sequential_page,
     semantic_extract_text,
 )
-from arkdicts.utils.utils import generate_filepath, generate_exports
+from arkdicts.utils.utils import generate_exports, generate_filepath
 
 dict_name = os.path.splitext(os.path.basename(__file__))[0]
 titles_path, rime_path, fcitx_path = generate_filepath(dict_name)

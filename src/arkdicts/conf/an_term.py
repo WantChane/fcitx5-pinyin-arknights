@@ -1,5 +1,7 @@
 import os
+
 from mw2fcitx.tweaks.moegirl import tweak_split_word_with
+
 from arkdicts.custom_tweaks import tweak_mapping
 from arkdicts.utils.parse_page import parse_page
 from arkdicts.utils.utils import generate_exports, generate_filepath

@@ -1,7 +1,8 @@
 import os
-from pathlib import Path
-from mw2fcitx.version import PKG_VERSION
 from datetime import datetime
+from pathlib import Path
+
+from mw2fcitx.version import PKG_VERSION
 
 
 def get_dict_set(conf_dir):

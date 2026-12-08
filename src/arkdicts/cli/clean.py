@@ -1,9 +1,10 @@
 import os
-import click
 import shutil
 from pathlib import Path
-from typing import List
-from arkdicts.constant import PRESERVED_PATHS, OUTPUT_DIR
+
+import click
+
+from arkdicts.constant import OUTPUT_DIR, PRESERVED_PATHS
 
 
 @click.command("clean")
@@ -11,7 +12,7 @@ from arkdicts.constant import PRESERVED_PATHS, OUTPUT_DIR
 @click.option("--quiet", "-q", is_flag=True, help="Enable quiet output")
 def command(
     work_directory: str = OUTPUT_DIR,
-    preserved_paths: List[str] = PRESERVED_PATHS,
+    preserved_paths: list[str] = PRESERVED_PATHS,
     quiet: bool = False,
     verbose: bool = False,
 ) -> None:

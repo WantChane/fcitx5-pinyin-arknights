@@ -1,7 +1,9 @@
 import os
+
 import click
-from arkdicts.constant import ALL_DICTS, CONF_DIR
 from mw2fcitx.main import inner_main
+
+from arkdicts.constant import ALL_DICTS, CONF_DIR
 
 
 def build_dictionary(dict_name):

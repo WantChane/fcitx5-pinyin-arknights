@@ -26,3 +26,6 @@ dev = [
     "pytest>=8.4.2",
     "ruff>=0.14.0",
 ]
+
+[tool.ruff]
+target-version = "py310"

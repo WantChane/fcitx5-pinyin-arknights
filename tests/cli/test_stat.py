@@ -1,6 +1,8 @@
 import re
+
 import pytest
 from click.testing import CliRunner
+
 from arkdicts.cli.stat import command
 
 
