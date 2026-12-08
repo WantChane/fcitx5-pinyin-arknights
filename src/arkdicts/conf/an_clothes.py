@@ -1,7 +1,8 @@
 import os
+
 from arkdicts.custom_tweaks import tweak_find_chinese, tweak_remove_chars
 from arkdicts.utils.parse_page import parse_page
-from arkdicts.utils.utils import generate_filepath, generate_exports
+from arkdicts.utils.utils import generate_exports, generate_filepath
 
 dict_name = os.path.splitext(os.path.basename(__file__))[0]
 titles_path, rime_path, fcitx_path = generate_filepath(dict_name)

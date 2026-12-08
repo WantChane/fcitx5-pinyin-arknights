@@ -1,20 +1,22 @@
-import re
-from typing import List, Iterator, Optional, Tuple
-import click
-import os
-from dataclasses import dataclass, field
-from pathlib import Path
-from arkdicts.utils.utils import echo_or_github_output
 import contextlib
-import tempfile
+import io
+import os
+import re
 import shutil
 import subprocess
 import tarfile
-import io
+import tempfile
+from collections.abc import Iterator
+from dataclasses import dataclass, field
+from pathlib import Path
+
+import click
+
+from arkdicts.utils.utils import echo_or_github_output
 
 
 @contextlib.contextmanager
-def git_ref_path(resource: str) -> Iterator[Tuple[str, str]]:
+def git_ref_path(resource: str) -> Iterator[tuple[str, str]]:
     if ":" not in resource:
         if not os.path.exists(resource):
             raise click.ClickException(f"Path '{resource}' does not exist")
@@ -55,7 +57,7 @@ def git_ref_path(resource: str) -> Iterator[Tuple[str, str]]:
 
 @dataclass
 class MarkdownContent:
-    lines: List[str] | None = None
+    lines: list[str] | None = None
 
     def append(self, text: str, echo: bool = False, **kwargs) -> None:
         if self.lines is not None and len(self.lines) >= 0:
@@ -80,7 +82,7 @@ class MarkdownContent:
 class DiffProcessor:
     markdown_content: MarkdownContent = field(default_factory=MarkdownContent)
     ignore_content_regex: re.Pattern = re.compile(r"^version: ")
-    ignore_extensions: List[str] = field(default_factory=lambda: [".md", ".dict"])
+    ignore_extensions: list[str] = field(default_factory=lambda: [".md", ".dict"])
 
     path_mapping: dict = field(default_factory=dict)
 
@@ -115,10 +117,10 @@ class DiffProcessor:
 
     def diff_file(
         self,
-        file1: Optional[str],
-        file2: Optional[str],
-        file1_display: Optional[str],
-        file2_display: Optional[str],
+        file1: str | None,
+        file2: str | None,
+        file1_display: str | None,
+        file2_display: str | None,
         verbose: bool = False,
     ) -> bool:
         set1 = self.content_to_set(file1) if file1 and os.path.exists(file1) else set()

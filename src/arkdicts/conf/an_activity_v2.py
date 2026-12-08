@@ -1,5 +1,7 @@
 import os
+
 from mw2fcitx.tweaks.moegirl import tweak_split_word_with
+
 from arkdicts.custom_tweaks import (
     tweak_delete_by_regex,
     tweak_find_chinese,
@@ -7,7 +9,7 @@ from arkdicts.custom_tweaks import (
     tweak_replace_regex,
 )
 from arkdicts.utils.parse_page import parse_sequential_page
-from arkdicts.utils.utils import generate_filepath, generate_exports
+from arkdicts.utils.utils import generate_exports, generate_filepath
 
 dict_name = os.path.splitext(os.path.basename(__file__))[0]
 titles_path, rime_path, fcitx_path = generate_filepath(dict_name)

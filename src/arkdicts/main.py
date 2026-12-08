@@ -1,5 +1,6 @@
 import click
-from arkdicts.cli import diff, stat, update, list, clean, build, label
+
+from arkdicts.cli import build, clean, diff, label, list, stat, update
 
 
 @click.group()

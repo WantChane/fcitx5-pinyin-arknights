@@ -1,4 +1,5 @@
 import click
+
 from arkdicts.constant import ALL_DICTS
 
 

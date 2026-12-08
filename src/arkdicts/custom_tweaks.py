@@ -1,12 +1,9 @@
-from typing import List
-
-
 def tweak_trim_parentheses_suffix():
     import re
 
     pattern = re.compile(r"\s*[（(][^（）)]*[）)]$")
 
-    def trim_parentheses_suffix(items: List[str]) -> List[str]:
+    def trim_parentheses_suffix(items: list[str]) -> list[str]:
         return [pattern.sub("", item) for item in items]
 
     return trim_parentheses_suffix
@@ -18,7 +15,7 @@ def tweak_delete_by_regex(regexes):
     combined_pattern = r"(?:%s)" % "|".join(f"(?:{r})" for r in regexes)
     compiled = regex_compile(combined_pattern)
 
-    def delete_by_regex(items: List[str]):
+    def delete_by_regex(items: list[str]):
         return [s for s in items if not compiled.search(s)]
 
     return delete_by_regex
@@ -29,7 +26,7 @@ def tweak_replace_regex(regex_pattern: str):
 
     pattern = re.compile(regex_pattern)
 
-    def replace_regex(items: List[str]) -> List[str]:
+    def replace_regex(items: list[str]) -> list[str]:
         ret = []
         for item in items:
             modified_item = pattern.sub("", item)
@@ -57,7 +54,7 @@ def tweak_find_chinese(allowed_chars=None, connector_only=False, strict=False):
     if strict:
         strict_pattern = re.compile(f"[^\\u4e00-\\u9fff{escaped_chars}]")
 
-    def find_chinese(items: List[str]) -> List[str]:
+    def find_chinese(items: list[str]) -> list[str]:
         result = []
         for item in items:
             item = item.strip()

@@ -1,9 +1,8 @@
 import requests
-from typing import Dict, List, Optional
 
 
 def send_request(
-    method: str, url: str, token: str, data: Optional[Dict] = None
+    method: str, url: str, token: str, data: dict | None = None
 ) -> requests.Response:
     headers = {
         "Authorization": f"token {token}",
@@ -15,7 +14,7 @@ def send_request(
     return response
 
 
-def get_all_labels(owner: str, repo: str, token: str) -> Optional[List]:
+def get_all_labels(owner: str, repo: str, token: str) -> list | None:
     url = f"https://api.github.com/repos/{owner}/{repo}/labels"
     response = send_request("GET", url, token)
     all_data = response.json()
@@ -36,7 +35,7 @@ def add_label(
     token: str,
     label_name: str,
     color: str,
-    description: Optional[str] = None,
+    description: str | None = None,
 ) -> bool:
     url = f"https://api.github.com/repos/{owner}/{repo}/labels"
     data = {
@@ -63,4 +62,3 @@ def delete_label(owner: str, repo: str, token: str, label_name: str) -> bool:
     if response.status_code != 204:
         return False
     return True
-

@@ -1,15 +1,16 @@
 import os
-from typing import Optional
+
 import click
 import requests
-from arkdicts.constant import ROOT_DIR
+
 from arkdicts.cli import build
+from arkdicts.constant import ROOT_DIR
 from arkdicts.utils.utils import echo_or_github_output
 
 
 def get_raw_github_file(
     owner: str, repo: str, path: str, branch: str = "main"
-) -> Optional[str]:
+) -> str | None:
     raw_url = f"https://raw.githubusercontent.com/{owner}/{repo}/{branch}/{path}"
 
     try:
@@ -23,13 +24,13 @@ def get_raw_github_file(
         return None
 
 
-def read_local_version(version_file: str) -> Optional[str]:
+def read_local_version(version_file: str) -> str | None:
     if not os.path.exists(version_file):
         return None
     try:
         with open(version_file, "r", encoding="utf-8") as f:
             return f.read().strip()
-    except IOError as e:
+    except OSError as e:
         click.echo(
             click.style(f"Failed to read the verison file: {e}", fg="red"), err=True
         )
@@ -41,7 +42,7 @@ def write_local_version(version_file: str, version: str) -> bool:
         with open(version_file, "w", encoding="utf-8") as f:
             f.write(version)
         return True
-    except IOError as e:
+    except OSError as e:
         click.echo(
             click.style(f"Failed to write the version file: {e}", fg="red"), err=True
         )

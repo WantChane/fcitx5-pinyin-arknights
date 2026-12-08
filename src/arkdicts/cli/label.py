@@ -1,7 +1,9 @@
 import os
 import time
+
 import click
-from arkdicts.api.github import get_all_labels, delete_label, add_label
+
+from arkdicts.api.github import add_label, delete_label, get_all_labels
 from arkdicts.constant import ALL_DICTS, REQUEST_DELAY
 
 

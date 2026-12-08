@@ -1,6 +1,7 @@
-import click
 import re
 from collections import Counter
+
+import click
 
 
 def collect_special_characters(text):

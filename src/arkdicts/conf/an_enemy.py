@@ -1,12 +1,14 @@
 import os
+
 from mw2fcitx.tweaks.moegirl import tweak_split_word_with
+
 from arkdicts.constant import (
     MW_LIMIT,
     REQUEST_DELAY,
     USER_AGENT,
 )
 from arkdicts.custom_tweaks import tweak_find_chinese, tweak_trim_parentheses_suffix
-from arkdicts.utils.utils import generate_filepath, generate_exports
+from arkdicts.utils.utils import generate_exports, generate_filepath
 
 dict_name = os.path.splitext(os.path.basename(__file__))[0]
 titles_path, rime_path, fcitx_path = generate_filepath(dict_name)

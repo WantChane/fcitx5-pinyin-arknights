@@ -1,9 +1,11 @@
-import click
 import os
-from arkdicts.constant import OUTPUT_DIR
+
+import click
+
 from arkdicts.constant import (
     BUILD_DATE,
     FIXFILE_FILE,
+    OUTPUT_DIR,
 )
 
 
@@ -18,9 +20,8 @@ def echo_or_github_output(message: dict, verbose: bool = False):
     if "GITHUB_OUTPUT" in os.environ:
         try:
             with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
-                for key, value in message.items():
-                    fh.write(f"{key}={value}\n")
-        except IOError as e:
+                fh.writelines(f"{key}={value}\n" for key, value in message.items())
+        except OSError as e:
             click.echo(
                 click.style(
                     f"Failed to write {os.environ['GITHUB_OUTPUT']}: {e}", fg="red"

@@ -1,11 +1,13 @@
 import os
+
 from mw2fcitx.tweaks.moegirl import tweak_trim_suffix
+
 from arkdicts.constant import (
     MW_LIMIT,
     REQUEST_DELAY,
     USER_AGENT,
 )
-from arkdicts.custom_tweaks import tweak_trim_parentheses_suffix, tweak_find_chinese
+from arkdicts.custom_tweaks import tweak_find_chinese, tweak_trim_parentheses_suffix
 from arkdicts.utils.utils import generate_exports, generate_filepath
 
 dict_name = os.path.splitext(os.path.basename(__file__))[0]

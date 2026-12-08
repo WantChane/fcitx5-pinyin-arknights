@@ -1,4 +1,5 @@
 import os
+
 from arkdicts.utils.parse_page import parse_page
 from arkdicts.utils.utils import generate_exports, generate_filepath
 

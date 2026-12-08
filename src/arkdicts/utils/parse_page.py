@@ -1,12 +1,14 @@
-import re
 import os
+import re
 import time
 import urllib.parse
-from bs4.element import NavigableString
+from collections.abc import Callable
+
 import requests
 from bs4 import BeautifulSoup, CData, Comment, Tag
-from typing import Callable, Dict, List, Optional
-from arkdicts.constant import USER_AGENT, REQUEST_DELAY
+from bs4.element import NavigableString
+
+from arkdicts.constant import REQUEST_DELAY, USER_AGENT
 
 SEMANTIC_SKIP_TAGS = {
     "del",
@@ -52,7 +54,7 @@ def fetch_page_content(
 ) -> BeautifulSoup:
     """获取页面内容并返回BeautifulSoup对象"""
     if os.environ["AD_BUILD_LOCAL"] == "1":
-        raise EnvironmentError()
+        raise OSError()
 
     encoded_title = urllib.parse.quote(page_title)
     api_url = f"{base_url}?action=parse&page={encoded_title}&format=json&formatversion=2&utf8=1"
@@ -69,7 +71,7 @@ def fetch_page_content(
 
 
 def extract_text(
-    attribute: Optional[str] = None, recursive: bool = True
+    attribute: str | None = None, recursive: bool = True
 ) -> Callable[[Tag], str]:
     def extract_text_inner(element: Tag) -> str:
         if attribute:
@@ -148,7 +150,7 @@ def parse_page(
         print(f"Successfully extracted {len(elements)} elements to: {output_path}")
         return True
 
-    except EnvironmentError:
+    except OSError:
         return False
     except Exception as e:
         print(f"Processing error: {e}")
@@ -158,8 +160,8 @@ def parse_page(
 def parse_structured_page(
     page_title: str,
     output_path: str,
-    selectors: Dict[str, List[str]],
-    extractor: Optional[List[Callable[[Tag], str]]] = None,
+    selectors: dict[str, list[str]],
+    extractor: list[Callable[[Tag], str]] | None = None,
     delimiter: str = ",",
 ) -> bool:
     """提取结构化页面数据"""
@@ -210,7 +212,7 @@ def parse_structured_page(
         print(f"Successfully extracted {len(root_elements)} rows to: {output_path}")
         return True
 
-    except EnvironmentError:
+    except OSError:
         return False
     except Exception as e:
         print(f"Processing error: {e}")
@@ -220,8 +222,8 @@ def parse_structured_page(
 def parse_sequential_page(
     page_title: str,
     output_path: str,
-    selectors: List[str],
-    extractor: Optional[List[Callable[[Tag], str]]] = None,
+    selectors: list[str],
+    extractor: list[Callable[[Tag], str]] | None = None,
     delimiter: str = ",",
 ) -> bool:
     num_selectors = len(selectors)
@@ -295,7 +297,7 @@ def parse_sequential_page(
         print(f"Successfully extracted {len(lines)} rows to: {output_path}")
         return True
 
-    except EnvironmentError:
+    except OSError:
         return False
     except Exception as e:
         print(f"Processing error: {e}")
