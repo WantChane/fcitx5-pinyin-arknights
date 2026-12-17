@@ -1,62 +1,62 @@
 ---
 name: an_abnormal
 sort: by_weight
-version: 26.12.09
+version: 26.12.17
 ...
-缴械	jiao xie
-寒冷	han leng
-无敌	wu di
-不可选中	bu ke xuan zhong
-孤立	gu li
-对地规避	dui di gui bi
+失衡免疫	shi heng mian yi
+不可阻挡	bu ke zu dang
+晕眩抗性	yun xuan kang xing
+隐匿	yin ni
 被传送	bei chuan song
+阻回	zu hui
+战栗	zhan li
+寒冷	han leng
+对地规避	dui di gui bi
 浮空	fu kong
+沉默	chen mo
+麻痹震颤	ma bi zhen chan
+沉睡抗性	chen shui kang xing
+缚地抗性	fu di kang xing
+禁锢	jin gu
+浮空抗性	fu kong kang xing
+无敌	wu di
+恐惧抗性	kong ju kang xing
+无法行动	wu fa xing dong
+浮空强化	fu kong qiang hua
+隐藏	yin cang
 恐惧	kong ju
 噩梦	e meng
-强制缴械	qiang zhi jiao xie
-沉睡抗性	chen shui kang xing
-禁疗	jin liao
-麻痹	ma bi
-小睡	xiao shui
-元素免疫	yuan su mian yi
-束缚	shu fu
-强制状态抵抗	qiang zhi zhuang tai di kang
-战栗抗性	zhan li kang xing
-沉默抗性	chen mo kang xing
-恐惧抗性	kong ju kang xing
-禁锢	jin gu
-阻挡失能	zu dang shi neng
-沉默	chen mo
-战栗	zhan li
-麻痹震颤	ma bi zhen chan
-自缚	zi fu
-隐藏	yin cang
-冻结抗性	dong jie kang xing
-诱导	you dao
-闭锁	bi suo
-诱导抗性	you dao kang xing
-无法行动	wu fa xing dong
-麻痹抗性	ma bi kang xing
-离地	li di
-技力封闭	ji li feng bi
-技能强启	ji neng qiang qi
-阻回	zu hui
 迷彩	mi cai
-浮空强化	fu kong qiang hua
-浮空抗性	fu kong kang xing
-被传送抗性	bei chuan song kang xing
-自惧	zi ju
-静默	jing mo
-放逐	fang zhu
-不可阻挡	bu ke zu dang
-无法撤退	wu fa che tui
-晕眩抗性	yun xuan kang xing
-缚地抗性	fu di kang xing
-缚地	fu di
-隐匿	yin ni
-不死	bu si
+元素免疫	yuan su mian yi
+自缚	zi fu
 冻结	dong jie
-晕眩	yun xuan
+强制状态抵抗	qiang zhi zhuang tai di kang
+诱导	you dao
+技力封闭	ji li feng bi
+缴械	jiao xie
+小睡	xiao shui
+自惧	zi ju
+冻结抗性	dong jie kang xing
+放逐	fang zhu
+孤立	gu li
+阻挡失能	zu dang shi neng
+麻痹抗性	ma bi kang xing
 沉睡	chen shui
-失衡免疫	shi heng mian yi
+不可选中	bu ke xuan zhong
+缚地	fu di
+战栗抗性	zhan li kang xing
+晕眩	yun xuan
+静默	jing mo
+离地	li di
+不死	bu si
+无法撤退	wu fa che tui
+麻痹	ma bi
+闭锁	bi suo
+被传送抗性	bei chuan song kang xing
+沉默抗性	chen mo kang xing
+技能强启	ji neng qiang qi
+诱导抗性	you dao kang xing
 塔不可选中	ta bu ke xuan zhong
+束缚	shu fu
+禁疗	jin liao
+强制缴械	qiang zhi jiao xie
