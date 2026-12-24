@@ -1,70 +1,101 @@
+# rime_dicts/an_activity_v2.dict.yaml
+
+```diff
+--- v26.12.17.9bb37d:data/rime_dicts/an_activity_v2.dict.yaml
++++ data/rime_dicts/an_activity_v2.dict.yaml
+@@ -0,159 +1,160 @@
++ 玲珑心愿	ling long xin yuan
+```
+
 # titles/an_activity_v2_titles.txt
 
 ```diff
---- v26.12.09.f376c7:data/titles/an_activity_v2_titles.txt
+--- v26.12.17.9bb37d:data/titles/an_activity_v2_titles.txt
 +++ data/titles/an_activity_v2_titles.txt
-@@ -0,310 +1,311 @@
-+ 未许之地·复刻,支线故事复刻活动
+@@ -0,311 +2,313 @@
++ 玲珑心愿,其他活动
++ 跨年纪念2027,纪念活动
 ```
 
 # rime_dicts/an_all.dict.yaml
 
 ```diff
---- v26.12.09.f376c7:data/rime_dicts/an_all.dict.yaml
+--- v26.12.17.9bb37d:data/rime_dicts/an_all.dict.yaml
 +++ data/rime_dicts/an_all.dict.yaml
-@@ -0,13784 +12,13796 @@
-+ 争锋频道绿藤城	zheng feng pin dao lv teng cheng
-+ 争锋频道蜜果城	zheng feng pin dao mi guo cheng
-+ 争锋频道青草城	zheng feng pin dao qing cao cheng
-+ 人们我们	ren men wo men
-+ 卫戍协议盟约	wei shu xie yi meng yue
-+ 卫戍协议规程	wei shu xie yi gui cheng
-+ 新章节局部坏死预热活动	xin zhang jie ju bu huai si yu re huo dong
-+ 时间啊向前	shi jian a xiang qian
-+ 明日方舟中国国家地理合作活动	ming ri fang zhou zhong guo guo jia di li he zuo huo dong
-+ 明日方舟肯德基合作活动	ming ri fang zhou ken de ji he zuo huo dong
-+ 特派信使使命必达	te pai xin shi shi ming bi da
-+ 视相博物馆演化	shi xiang bo wu guan yan hua
+@@ -0,13796 +7,13803 @@
++ 兔兔投影灯	tu tu tou ying deng
++ 吉时溶月	ji shi rong yue
++ 同心	tong xin
++ 标志物考据模板	biao zhi wu kao ju mu ban
++ 欢庆时分	huan qing shi fen
++ 气球	qi qiu
++ 玲珑心愿	ling long xin yuan
 ```
 
 # titles/an_all_titles.txt
 
 ```diff
---- v26.12.09.f376c7:data/titles/an_all_titles.txt
+--- v26.12.17.9bb37d:data/titles/an_all_titles.txt
 +++ data/titles/an_all_titles.txt
-@@ -0,28501 +33,28534 @@
-+ DS-8 奇妙夜/敌方情报pro
-+ DS-EX-8 待继章/敌方情报pro
-+ IG-DF-4 团体战竞技场/敌方情报pro
-+ ISW-NO 似曾相识/敌方情报pro
-+ ISW-NO 据险固守/敌方情报pro
-+ ISW-NO 神出鬼没/敌方情报pro
-+ ISW-NO 还之彼身/敌方情报pro
-+ JT8-2 睁眼，便是日暮/敌方情报pro
-+ RA-NO 大地病征(沙洲遗闻)/敌方情报pro
-+ T-2 熔岩竞技场/敌方情报pro
-+ TN-3 幕间重影/敌方情报pro
-+ “可浮空区块”
-+ 争锋频道绿藤城
-+ 争锋频道蜜果城
-+ 争锋频道青草城
-+ 人们我们
-+ 卫戍协议盟约
-+ 卫戍协议规程
-+ 寻访模拟/中坚干员轮换卡池79
-+ 寻访模拟/干员轮换卡池200
-+ 寻访模拟/现实之上六百米 复刻
-+ 拟生态
-+ 新章节局部坏死预热活动
-+ 时间啊向前
-+ 明日方舟中国国家地理合作活动
-+ 明日方舟肯德基合作活动
-+ 晓歌/干员密录/2/data
-+ 未许之地2026
-+ 未许之地2026/活动公告
-+ 梦境通讯
-+ 特派信使使命必达
-+ 矢量突破：拟生态
-+ 视相博物馆演化
+@@ -1,28534 +16,28549 @@
+- 清澈水域(无描述)
++ 1103生日糕点
++ DS-EX-1 坏巫婆/敌方情报pro
++ DS-EX-5 碎弹珠/敌方情报pro
++ DS-EX-7 旧挎包/敌方情报pro
++ December Will Shine
++ “欢庆时分”气球
++ 兔兔投影灯
++ 制作组通讯/72
++ 博士蛋糕（1103款）
++ 多索雷斯假日/标志物考据模板
++ 清澈水域
++ 特辑/吉时溶月
++ 玲珑心愿
++ 跨年欢庆 同心
++ 跨年纪念2027
++ 阿米娅的生日蛋糕（2026）
+```
+
+# rime_dicts/an_clothes.dict.yaml
+
+```diff
+--- v26.12.17.9bb37d:data/rime_dicts/an_clothes.dict.yaml
++++ data/rime_dicts/an_clothes.dict.yaml
+@@ -0,489 +3,492 @@
++ 栖玄羽	qi xuan yu
++ 溶溶月	rong rong yue
++ 驻玉台	zhu yu tai
+```
+
+# titles/an_clothes_titles.txt
+
+```diff
+--- v26.12.17.9bb37d:data/titles/an_clothes_titles.txt
++++ data/titles/an_clothes_titles.txt
+@@ -0,536 +3,539 @@
++ 栖玄羽
++ 溶溶月
++ 驻玉台
+```
+
+# rime_dicts/an_item.dict.yaml
+
+```diff
+--- v26.12.17.9bb37d:data/rime_dicts/an_item.dict.yaml
++++ data/rime_dicts/an_item.dict.yaml
+@@ -0,1298 +1,1299 @@
++ 吉时溶月	ji shi rong yue
+```
+
+# titles/an_item_titles.txt
+
+```diff
+--- v26.12.17.9bb37d:data/titles/an_item_titles.txt
++++ data/titles/an_item_titles.txt
+@@ -0,1370 +3,1373 @@
++ 1103生日糕点
++ 特辑/吉时溶月
++ 阿米娅的生日蛋糕（2026）
 ```
 
